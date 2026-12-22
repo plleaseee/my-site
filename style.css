@@ -1,0 +1,158 @@
+@font-face {
+    font-family: "Lack UA";
+    src: url("fonts/LackUA-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Lack UA Line";
+    src: url("fonts/LackUA-LineRegular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 28px 16px;
+    background-color: #111111;
+    color: #171717;
+    font-family: "Lack UA", Arial, sans-serif;
+}
+
+main {
+    width: 800px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #f8f9ef;
+}
+
+.header {
+    background-color: #c8102e;
+    padding: 34px 30px;
+    text-align: center;
+    color: #080808;
+}
+
+.header h1 {
+    margin: 0;
+    font-family: "Lack UA", Arial, sans-serif;
+    font-size: 68px;
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: 2px;
+}
+
+.menu {
+    background-color: #e7f5fa;
+    padding: 16px 30px;
+    border-bottom: 4px solid #d71920;
+}
+
+.menu a {
+    display: inline-block;
+    margin-right: 25px;
+    color: #bd171d;
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #111111;
+    text-decoration: underline;
+}
+
+.content {
+    background-color: #fbfbf2;
+    padding: 30px 34px;
+    border: 3px solid #d71920;
+}
+
+.content h2 {
+    margin: 0 0 18px;
+    color: #c8102e;
+    font-family: "Lack UA", Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.content p {
+    margin: 0 0 18px;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.content img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    border: 2px solid #d71920;
+}
+
+.footer {
+    background-color: #c8102e;
+    color: #080808;
+    padding: 18px 24px;
+    text-align: center;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px 6px;
+    }
+
+    .header {
+        padding: 28px 16px;
+    }
+
+    .header h1 {
+        font-size: 40px;
+    }
+
+    .menu {
+        padding: 14px 16px;
+    }
+
+    .menu a {
+        margin-right: 14px;
+        margin-bottom: 5px;
+        font-size: 15px;
+    }
+
+    .content {
+        padding: 22px 18px;
+    }
+
+    .content h2 {
+        font-size: 26px;
+    }
+
+    .content p {
+        font-size: 15px;
+    }
+}
+
+.header h1 {
+    color: #080808;
+}
+
+.header h1 {
+    color: #000000;
+    -webkit-text-stroke: 0;
+    text-shadow: none;
+}
+
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 48px;
+    }
+}
