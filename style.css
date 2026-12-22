@@ -1,6 +1,6 @@
 @font-face {
     font-family: "Lack UA";
-    src: url("fonts/LackUA-Regular.woff2") format("woff2");
+    src: url("LackUA-Regular.woff2") format("woff2");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
     font-family: "Lack UA Line";
-    src: url("fonts/LackUA-LineRegular.woff2") format("woff2");
+    src: url("LackUA-LineRegular.woff2") format("woff2");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
